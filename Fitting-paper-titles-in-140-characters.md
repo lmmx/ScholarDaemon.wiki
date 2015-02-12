@@ -2,7 +2,7 @@ A function determines the character limit, as currently described in the t.co de
 
 ```r
 InCharLimit <- function(tweet.url.string = '') {
-  # Cautious: assume link will be longest possible (https, 23 characters)...
+  # Cautious: assume link will be longest possible (https, 23 characters)
   url.char.count <- https.chars <- 23L
   http.chars <- 22L
   # https://dev.twitter.com/overview/t.co
