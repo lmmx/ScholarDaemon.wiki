@@ -11,3 +11,13 @@ questionably.encoded.msg.html <- strsplit(raw.msg.oneline, "Content-Transfer-Enc
 ```
 >
 > R currently lacks a URL-safe base64 library, so this all begins to get complicated quite quickly - at the end of the above, after *string manipulation* you're left with output littered in `3D`s from the `%3D` encoding of `=`... long story short I chose 'full' format instead.
+
+This side of the package seems unfinished - the `gmailr` URL-safe base64 decoding function seems to be internal, `messages()` and `message()` methods are undocumented, but the full, URL-safe base64-, UTF-8-encoded message HTML can be read by setting a couple of functions up outside the scope of `message()`, peppered with a handful of `\r\n` line breaks to be stripped away:
+
+```r
+library('base64enc')
+Base64URL_Decode_To_Char = function(x) { rawToChar(Base64URL_Decode(x)) }
+Base64URL_Decode = function(x) { base64decode(gsub("_", "/", gsub("-", "+", x))) }
+
+eg.msg.html <- gsub('\r\n','',Base64URL_Decode_To_Char(eg.msg.resp.full.data))
+```
