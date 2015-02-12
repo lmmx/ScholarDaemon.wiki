@@ -15,6 +15,7 @@ setup_twitter_oauth(API.key, API.secret, access.token, access.token.secret)
 ```
 
 > <small>**NB** if you enter secure details like this, use RStudio, and keep work under version control, add the `.Rhistory` file to your `.gitignore` else they'll be published for the world to see!</small>
+
 To keep this persistent security clearance on file as for gmail, move your gmail file to `gmail_authfile.json` and make a new file `twitter_authfile.json` in R:
 
 ```r
