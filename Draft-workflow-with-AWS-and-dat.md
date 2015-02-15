@@ -20,17 +20,11 @@ Obviously potential for more subtle setup - must be useful, not spam, a fun new 
   * Sebastian Bauer's [If This Then Node](https://github.com/sebauer/if-this-then-node) on GitHub
   * William Casarin's [s3-blob-store](https://github.com/jb55/s3-blob-store)
   * [dat project](http://dat-data.com/)
-* [Why AWS Lambda is a Masterstroke from Amazon](http://research.gigaom.com/2015/01/why-aws-lambda-is-a-masterstroke-from-amazon/) by Janakiram MSV
-* [AWS Lambda Will Help Create a New Normal](http://thenewstack.io/aws-lambda-is-a-step-towards-creating-a-new-normal/) by Vivek Juneja
 * [Max Ogden's dat talk at UK Gov. Digital Service](https://www.youtube.com/watch?v=9n8sGD4Qncs) (40 mins) and [slides](http://maxogden.github.io/slides/dat-intro-talk)
-* Note to self: [*afterthought*](https://github.com/lmmx/draftposts/blob/master/afterthought-lit.md)
 * [Create a Lambda function](https://us-west-2.console.aws.amazon.com/lambda/home?region=us-west-2#/create) (AWS)
 * Execution time must be [60 seconds max.](http://stackoverflow.com/a/27644777/2668831)
 
 ### See also:
 
 * [Human Protein Tweetbots](jasonya.com/wp/human-protein-tweetbots/) by Jason McDermott
-* [HN comments on AWS λ](https://news.ycombinator.com/item?id=8602936#up_8604162)
-  * [Apache libcloud](https://libcloud.apache.org/), [StackStorm](stackstorm.com/2014/11/20/stackstorm-vs-aws-lambda-event-driven-computing-vs-event-driven-operations/)
-* <strike>[Receive emails on Amazon EC2 server](http://serverfault.com/questions/386210/receive-emails-on-amazon-ec2-server) on ServerFault</strike>
 * [Browser-Side Amazon S3 Uploads, Using CORS and JavaScript](https://news.ycombinator.com/item?id=4465484)
