@@ -11,4 +11,4 @@ Once browser-authenticated, there will now be a `.httr-oauth` file containing an
 ReadRDS('.httr-oauth')$<hash>$credentials
 ```
 
-and moved into `twitter_authfile.json`. These tokens [do not expire](https://dev.twitter.com/oauth/overview/faq)
+and moved into `twitter_authfile.json`. These tokens [do not expire](https://dev.twitter.com/oauth/overview/faq).
