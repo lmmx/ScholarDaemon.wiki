@@ -4,7 +4,7 @@ Multiple bots can be run through listing their short codes as arguments to `rund
 rundaemon idp
 ```
 
-for a `bot_registry.json` file under config containing:
+for a `bot_registry.json` file in the `config` folder containing:
 
 ```json
 {"bots":{"idp":"IDP_papers"}}
