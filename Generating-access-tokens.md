@@ -5,6 +5,10 @@ To generate tokens for accounts that aren't the app owner (i.e. the original acc
 
 The call to `setup_twitter_oauth` is agnostic as to the number of variables, using `do.call` to supply however many are in the `twitter_authfile.json`.
 
-Once browser-authenticated, there will now be a `.httr-oauth` file containing an access token key/secret pair. These can be accessed below `ReadRDS('.httr-oauth')$<hash>$credentials` and moved into twitter_authfile.json.
+Once browser-authenticated, there will now be a `.httr-oauth` file containing an access token key/secret pair. These can be accessed below
 
-* These tokens [do not expire](https://dev.twitter.com/oauth/overview/faq)
+```r
+ReadRDS('.httr-oauth')$<hash>$credentials
+```
+
+and moved into `twitter_authfile.json`. These tokens [do not expire](https://dev.twitter.com/oauth/overview/faq)
