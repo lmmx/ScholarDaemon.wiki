@@ -12,3 +12,12 @@ ReadRDS('.httr-oauth')$<hash>$credentials
 ```
 
 and moved into `twitter_authfile.json`. These tokens [do not expire](https://dev.twitter.com/oauth/overview/faq).
+
+```r
+h.o.file <- readRDS('.httr-oauth')
+h.o.tok.creds <- c(h.o.file[[1]]$credentials$oauth_token,h.o.file[[1]]$credentials$oauth_token_secret)
+```
+
+Then run `do.call(setup_twitter_oauth, h.o.tok.creds)` to receive an access token and store the token credentials in twitter_authfile.json such that you don't need to fetch a new one next time...
+
+`Note to self: come back to clarify this!`
