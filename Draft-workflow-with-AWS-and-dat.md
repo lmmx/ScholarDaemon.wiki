@@ -16,6 +16,7 @@ Obviously potential for more subtle setup - must be useful, not spam, a fun new 
 
 <code>TBC</code>
 
+* [April 2015 blog post on dat/EDA](http://biochemistri.es/dat-bids)
 * [AWS Lambda AKA Node.js meets IFTTT as a service!](http://blog.jeffdouglas.com/2015/01/29/aws-lambda-aka-node-js-meets-ifttt-as-a-service/) by Jeff Douglas
   * Sebastian Bauer's [If This Then Node](https://github.com/sebauer/if-this-then-node) on GitHub
   * William Casarin's [s3-blob-store](https://github.com/jb55/s3-blob-store)
